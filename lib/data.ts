@@ -33,7 +33,7 @@ export const socialLinks = [
   {
     icon: MapPin,
     label: "Address",
-    value: "Egypt, Cairo",
+    value: "Egypt, Giza",
     href: "https://www.google.com/maps/search/?api=1&query=Egypt,+Cairo",
   },
 ];

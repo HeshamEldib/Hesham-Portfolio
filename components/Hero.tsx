@@ -32,14 +32,14 @@ export default function Hero() {
           </h1>
 
           <h2 className="text-xl md:text-2xl text-gray-600 font-medium mb-8">
-            Full-Stack Developer{" "}
+            Junior Front-End Developer{" "}
             <span className="text-main">Next.js & TypeScript</span>
           </h2>
 
           <p className="text-gray-500 max-w-lg mb-10 text-lg leading-relaxed">
-            I build accessible, pixel-perfect, and performant web applications.
-            Passionate about crafting smooth user experiences using modern
-            technologies.
+            I build responsive, bilingual web experiences with Next.js, React,
+            and TypeScript. My recent work includes a bilingual e-commerce
+            storefront and a clinic management graduation project.
           </p>
 
           {/* Buttons */}
@@ -56,7 +56,7 @@ export default function Hero() {
             </Link>
 
             <a
-              href="/Hesham Eldib Full-Stack Developer Resume.pdf"
+              href="/Hesham_Eldib_Front-End_Developer_Resume.pdf"
               download
               className="group bg-white text-gray-900 border border-gray-300 px-8 py-3.5 rounded-full flex items-center gap-2 hover:border-main hover:text-main transition-colors duration-300 w-full sm:w-auto justify-center"
             >
